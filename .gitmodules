@@ -1,0 +1,6 @@
+[submodule "integrations/ha-dh-proxy"]
+	path = integrations/ha-dh-proxy
+	url = https://github.com/saidinesh5/ha-dh-proxy.git
+[submodule "integrations/ha-yolo-lite"]
+	path = integrations/ha-yolo-lite
+	url = https://github.com/saidinesh5/ha-yolo-lite.git
